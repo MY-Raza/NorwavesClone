@@ -53,7 +53,11 @@ export default function Services() {
                 <span className="text-sm text-muted-foreground" data-testid="text-service-5g-feature-3">AI-powered optimization</span>
               </div>
             </div>
-            <button className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" data-testid="button-service-5g-learn">
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" 
+              data-testid="button-service-5g-learn"
+            >
               Learn More <ArrowRight className="ml-2 w-4 h-4" />
             </button>
           </div>
@@ -85,7 +89,11 @@ export default function Services() {
                 <span className="text-sm text-muted-foreground" data-testid="text-service-integration-feature-3">End-to-end solutions</span>
               </div>
             </div>
-            <button className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" data-testid="button-service-integration-learn">
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" 
+              data-testid="button-service-integration-learn"
+            >
               Learn More <ArrowRight className="ml-2 w-4 h-4" />
             </button>
           </div>
@@ -117,7 +125,11 @@ export default function Services() {
                 <span className="text-sm text-muted-foreground" data-testid="text-service-devices-feature-3">Custom device configuration</span>
               </div>
             </div>
-            <button className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" data-testid="button-service-devices-learn">
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="text-primary font-medium hover:text-primary/80 transition-colors flex items-center" 
+              data-testid="button-service-devices-learn"
+            >
               Learn More <ArrowRight className="ml-2 w-4 h-4" />
             </button>
           </div>

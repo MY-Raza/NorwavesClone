@@ -67,17 +67,29 @@ export default function Footer() {
                 </button>
               </li>
               <li>
-                <button className="text-background/80 hover:text-background transition-colors text-left" data-testid="link-footer-private-5g">
+                <button 
+                  onClick={() => scrollToSection('services')}
+                  className="text-background/80 hover:text-background transition-colors text-left" 
+                  data-testid="link-footer-private-5g"
+                >
                   Private 5G
                 </button>
               </li>
               <li>
-                <button className="text-background/80 hover:text-background transition-colors text-left" data-testid="link-footer-system-integration">
+                <button 
+                  onClick={() => scrollToSection('services')}
+                  className="text-background/80 hover:text-background transition-colors text-left" 
+                  data-testid="link-footer-system-integration"
+                >
                   System Integration
                 </button>
               </li>
               <li>
-                <button className="text-background/80 hover:text-background transition-colors text-left" data-testid="link-footer-devices">
+                <button 
+                  onClick={() => scrollToSection('services')}
+                  className="text-background/80 hover:text-background transition-colors text-left" 
+                  data-testid="link-footer-devices"
+                >
                   Devices
                 </button>
               </li>
